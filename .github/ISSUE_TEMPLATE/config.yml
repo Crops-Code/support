@@ -4,5 +4,5 @@ contact_links:
     url: https://docs.clustercode.io
     about: Setup, usage, and how-to questions are answered in the docs.
   - name: ✉️ Account, billing, or anything else
-    url: mailto:support@clustercode.io
-    about: For account, billing, or other support that isn't a bug or feature request.
+    url: https://clustercode.io
+    about: Email support@clustercode.io for account, billing, or anything that isn't a bug or feature request.
