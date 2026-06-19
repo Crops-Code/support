@@ -1,0 +1,57 @@
+name: 🐛 Bug report
+description: Report something in ClusterCode that isn't working as expected
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug!
+
+        ⚠️ **This is a public repository.** Do not include secrets, API tokens,
+        credentials, or customer data. Please redact anything sensitive from logs
+        and screenshots.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug. What did you expect to happen, and what happened instead?
+      placeholder: When I run ..., I expected ..., but instead ...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps so we can reproduce the problem.
+      placeholder: |
+        1. Run `...`
+        2. Click ...
+        3. See error
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: CLI version (run `clustercode --version`) or VS Code extension version.
+      placeholder: "e.g. clustercode 0.1.0 / extension 0.9.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Paste any relevant (redacted) logs, or drag in screenshots.
+      render: shell
+    validations:
+      required: false

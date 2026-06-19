@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Documentation & how-to
+    url: https://docs.clustercode.io
+    about: Setup, usage, and how-to questions are answered in the docs.
+  - name: ✉️ Account, billing, or anything else
+    url: mailto:support@clustercode.io
+    about: For account, billing, or other support that isn't a bug or feature request.
