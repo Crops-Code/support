@@ -8,11 +8,11 @@ front door for everything our team can act on as engineering work.
 
 ## 🐛 Found a bug?
 
-[**Open a bug report →**](https://github.com/Crops-Code/support/issues/new?template=bug_report.yml)
+[**Open a bug report →**](https://github.com/clustercodehq/support/issues/new?template=bug_report.yml)
 
 ## 💡 Have a feature idea?
 
-[**Request a feature →**](https://github.com/Crops-Code/support/issues/new?template=feature_request.yml)
+[**Request a feature →**](https://github.com/clustercodehq/support/issues/new?template=feature_request.yml)
 
 ## 🙋 Need help or have a question?
 
